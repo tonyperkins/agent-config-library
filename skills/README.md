@@ -92,6 +92,7 @@ Instructions for the agent to follow when this skill runs.
 | `ship/` | `/ship` | Final verification before merge: tests, lint, secrets, changelog, PR |
 | `deploy-checklist/` | `/deploy-checklist` | Verify a change is ready to deploy |
 | `code-reviewer/` | `/code-reviewer` | Example skill demonstrating the expected layout |
+| `draft-blog-post/` | `/draft-blog-post` | Turn completed project work into a factual three-act draft for the Perkins Lab site |
 
 ## The Spec/Plan/Ship Pipeline
 

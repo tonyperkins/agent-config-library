@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draft Blog Post"
+  short_description: "Turn a completed project journey into a draft"
+  default_prompt: "Use $draft-blog-post to write a three-act draft about the work we just completed."
