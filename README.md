@@ -1,7 +1,8 @@
 # agent-config-library
 
-A personal reference repo for AI coding agent configuration: `CLAUDE.md` / `AGENTS.md` templates,
-composable rule snippets, skills, subagent definitions, settings, and MCP config examples.
+A personal reference repo for AI agent configuration: `CLAUDE.md` / `AGENTS.md` templates,
+composable rule snippets, skills, subagent definitions, settings, MCP config examples, and a
+vendor-neutral information-management operating layer.
 Deploy cross-tool — works with Claude Code, Cursor, Copilot, Gemini, Windsurf, and Codex.
 
 **This is not used at runtime.** Nothing here is symlinked or loaded automatically by any project.
@@ -33,6 +34,11 @@ to capture lessons as you find what actually works.
 | `output-styles/` | Output style configs (placeholder — format still emerging) |
 | `notes/` | Running log of lessons learned and where ideas came from |
 | `init/` | Scripts to bootstrap a new project's agent config from this repo |
+| `standards/` | Concise agent-facing operating standards shared across efforts |
+| `profiles/` | Lightweight starting profiles for research, discovery, software, and homelab work |
+| `templates/` | Minimal authority, effort-hub, and agent-instruction templates |
+| `adapters/` | Thin tool-specific guidance that preserves `AGENTS.md` as the common contract |
+| `pilots/` | Small, real-world applications used to validate the operating model |
 
 ## Quick start: bootstrap a new project
 
@@ -57,6 +63,23 @@ curl -fsSL https://raw.githubusercontent.com/tonyperkins/agent-config-library/re
 - `agents-md/` provides cross-tool templates that work with Cursor, Copilot, Codex, and others
 - `notes/lessons-learned.md` is the part worth being disciplined about updating — that's the
   actual compounding value of this repo over time
+
+## Information management
+
+Use [the agent guide](standards/information-management-agent-guide.md) before starting a
+meaningful new effort or changing an existing one. It answers where information belongs, how
+authority moves from Notion to Git, and what agents may treat as durable guidance.
+
+The common contract is deliberately small:
+
+1. Classify the effort and its phase.
+2. Identify one authoritative home for the information being changed.
+3. Read local `AGENTS.md` and linked project material before acting.
+4. Promote durable outcomes out of chat; do not leave competing editable copies.
+
+Use [bootstrap-effort](skills/bootstrap-effort/SKILL.md) to start a new effort and
+[audit-effort](skills/audit-effort/SKILL.md) to assess an existing one. Global skills provide
+workflow help; every repository still needs its own compact, self-contained `AGENTS.md`.
 
 ## Testing
 
